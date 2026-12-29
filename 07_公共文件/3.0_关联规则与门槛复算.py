@@ -3,7 +3,8 @@ from pathlib import Path
 import os,gzip,csv,json,statistics,itertools,collections
 root=Path(__file__).resolve().parent
 d=Path(os.getenv('JOB_REPRO_OUT','D:/JobRepro_20261216/results'))
-lex=json.loads(next(root.glob('阶段4_*/*/lexicon/tech_terms.json')).read_text(encoding='utf8'))
+lex_hits=sorted(root.parent.glob('*阶段4_*/stage4_*/lexicon/tech_terms.json')) or sorted(root.glob('*阶段4_*/stage4_*/lexicon/tech_terms.json'))
+lex=json.loads(lex_hits[0].read_text(encoding='utf8'))
 vocab={x['canonical'].lower() for x in lex['terms']}
 def read(f):
     with gzip.open(d/f,'rt',encoding='utf-8-sig',newline='') as stream:

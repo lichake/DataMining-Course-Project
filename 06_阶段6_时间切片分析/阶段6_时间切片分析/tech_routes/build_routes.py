@@ -317,7 +317,10 @@ cat_tab.to_csv(OUT / "04_类别_族内检验.csv", index=False, encoding="utf-8-
 log("词典外新词（token 口径）")
 parser = argparse.ArgumentParser()
 parser.add_argument("--tokens", type=Path)
-tok_path = parser.parse_args().tokens or sorted(S6.parent.glob("阶段4_*/stage4_*/output/jd_tokens.csv.gz"))[0]
+tok_path = parser.parse_args().tokens or (
+    sorted(S6.parent.glob("*阶段4_*/stage4_*/output/jd_tokens.csv.gz"))
+    or sorted(S6.parent.parent.glob("*阶段4_*/stage4_*/output/jd_tokens.csv.gz"))
+)[0]
 toks = pd.read_csv(tok_path)
 meta_map = dict(zip(b["record_id"], zip(b["job_family4"], b["year"])))
 toks = toks[toks["record_id"].isin(meta_map)].copy()

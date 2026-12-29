@@ -2,15 +2,26 @@
 import os, sys, subprocess, shutil, gzip, json
 from pathlib import Path
 
-root = Path(__file__).resolve().parent
+_HERE = Path(__file__).resolve().parent
+# 交付包里 reproduce.py 位于 07_公共文件/ 下，原版布局里直接位于项目根；向上找到含阶段 2 目录的那一级
+root = next((p for p in (_HERE, *_HERE.parents) if any(p.glob("*阶段2_*/stage2_*"))), _HERE)
 dest = Path(os.environ.get("JOB_REPRO_OUT", "D:/JobRepro_20261216/results")).resolve()
 dest.mkdir(parents=True, exist_ok=True)
 os.environ.update(PYTHONUTF8="1", PYTHONUNBUFFERED="1", MPLBACKEND="Agg",
                   MPLCONFIGDIR=str(dest / ".mpl"))
-src = {i: next(root.glob(f"阶段{i}_*/stage{i}_*")) for i in range(2,6)}
-src[6] = root / "阶段6_时间切片分析"
+def _pick(*patterns: str) -> Path:
+    """按顺序尝试多个通配，返回第一个命中：兼容「阶段N_…」原版布局与「0N_阶段N_…」交付包布局。"""
+    for pat in patterns:
+        hits = sorted(root.glob(pat))
+        if hits:
+            return hits[0]
+    raise FileNotFoundError("找不到目录，已尝试：" + " | ".join(patterns))
+
+
+src = {i: _pick(f"0{i}_阶段{i}_*/stage{i}_*", f"阶段{i}_*/stage{i}_*") for i in range(2, 6)}
+src[6] = _pick("06_阶段6_时间切片分析/阶段6_时间切片分析", "阶段6_时间切片分析")
 work = {i: dest / f"stage{i}" for i in src}
-raw = root / "JobResearchHub-main/data/main"
+raw = _pick("数据与汇报材料/JobResearchHub-main/data/main", "JobResearchHub-main/data/main")
 
 def run(i, *args):
     print(i, *args, flush=True)
@@ -44,7 +55,7 @@ if __name__=="__main__":
     start=int(sys.argv[1]) if len(sys.argv)>1 else 1
     if start==1:
         import openpyxl
-        wb=openpyxl.load_workbook(next(root.glob("阶段1*.xlsx")),read_only=True,data_only=True)
+        wb=openpyxl.load_workbook(_pick("*阶段1*/阶段1*.xlsx", "阶段1*.xlsx"),read_only=True,data_only=True)
         files=sorted(raw.glob("jobs-*.jsonl.gz"))
         count=sum(1 for p in files for line in read(p) if line)
         info=[str(wb.sheetnames),f"{len(files)} shards, {count} jobs"]

@@ -46,7 +46,8 @@ def log(msg: str) -> None:
 
 
 def p_join(pat: str) -> Path:
-    hits = sorted(ROOT.glob(pat))
+    # 交付包布局里阶段 6 多套了一层（06_阶段6_…/阶段6_…/），同级的阶段 4/5 在上一级，故两级都找
+    hits = sorted(ROOT.glob(pat)) or sorted(ROOT.parent.glob(pat))
     if not hits:
         raise FileNotFoundError(pat)
     return hits[0]
@@ -168,8 +169,8 @@ parser.add_argument("--jobs", type=Path)
 parser.add_argument("--tokens", type=Path)
 parser.add_argument("--no-cache", action="store_true")
 args = parser.parse_args()
-token_path = args.tokens or p_join("阶段4_*/stage4_*/output/jd_tokens.csv.gz")
-jobs = pd.read_csv(args.jobs or p_join("阶段5_*/stage5_*/data/clean_jobs.csv.gz"), low_memory=False)
+token_path = args.tokens or p_join("*阶段4_*/stage4_*/output/jd_tokens.csv.gz")
+jobs = pd.read_csv(args.jobs or p_join("*阶段5_*/stage5_*/data/clean_jobs.csv.gz"), low_memory=False)
 jobs["full_jd"] = jobs["full_jd"].fillna("")
 tok_ids = set(pd.read_csv(token_path, usecols=["record_id"])["record_id"])
 
