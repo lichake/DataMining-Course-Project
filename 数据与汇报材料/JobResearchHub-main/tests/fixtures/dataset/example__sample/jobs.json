@@ -1,0 +1,42 @@
+[
+  {
+    "record_id": "sample-001",
+    "company_name": "示例科技",
+    "source_job_id": "sample-001",
+    "title": "机器人软件工程师",
+    "locations": ["深圳"],
+    "requirements": "熟悉 C++ 和 ROS，有 RoboMaster 竞赛经历者优先。",
+    "full_jd": "岗位职责\n\n开发机器人控制软件。\n\n任职要求\n\n熟悉 C++ 和 ROS，有 RoboMaster 竞赛经历者优先。",
+    "source": {"platform": "synthetic", "url": "https://example.invalid/jobs/1"}
+  },
+  {
+    "record_id": "sample-002",
+    "company_name": "示例科技",
+    "source_job_id": "sample-002",
+    "title": "算法工程师",
+    "locations": ["北京"],
+    "requirements": "熟悉 Python 和机器学习，有 ACM/ICPC 或 Kaggle 经历者优先。",
+    "full_jd": "岗位职责\n\n训练和评估机器学习模型。\n\n任职要求\n\n熟悉 Python 和机器学习，有 ACM/ICPC 或 Kaggle 经历者优先。",
+    "source": {"platform": "synthetic", "url": "https://example.invalid/jobs/2"}
+  },
+  {
+    "record_id": "sample-003",
+    "company_name": "示例科技",
+    "source_job_id": "sample-003",
+    "title": "嵌入式工程师",
+    "locations": ["杭州"],
+    "requirements": "熟悉 MCU 和 RTOS，电子设计竞赛获奖者优先。",
+    "full_jd": "岗位职责\n\n开发嵌入式固件。\n\n任职要求\n\n熟悉 MCU 和 RTOS，电子设计竞赛获奖者优先。",
+    "source": {"platform": "synthetic", "url": "https://example.invalid/jobs/3"}
+  },
+  {
+    "record_id": "sample-004",
+    "company_name": "示例科技",
+    "source_job_id": "sample-004",
+    "title": "后端工程师",
+    "locations": ["上海"],
+    "requirements": "熟悉 Python、数据库和网络编程。",
+    "full_jd": "岗位职责\n\n开发后端服务。\n\n任职要求\n\n熟悉 Python、数据库和网络编程。",
+    "source": {"platform": "synthetic", "url": "https://example.invalid/jobs/4"}
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "说明": "阶段 5 的 AI 对比专用扩展词表：AI 回答里常提到、但阶段 4 的 225 词技术词典没有收录的工具/模型名。只为「AI 提及 → 真实JD覆盖率」这一步服务，不改动阶段 4 的词典与已产出的结果。口径：本表词条在 JD 全文上做大小写不敏感的别名匹配统计覆盖率（阶段 4 词典词条则沿用分词后的 token 统计）。",
+  "terms": [
+    {"canonical": "milvus", "aliases": ["milvus"], "category": "向量数据库"},
+    {"canonical": "faiss", "aliases": ["faiss"], "category": "向量数据库"},
+    {"canonical": "pinecone", "aliases": ["pinecone"], "category": "向量数据库"},
+    {"canonical": "vllm", "aliases": ["vllm"], "category": "推理"},
+    {"canonical": "jmeter", "aliases": ["jmeter"], "category": "测试工具"},
+    {"canonical": "pytest", "aliases": ["pytest"], "category": "测试工具"},
+    {"canonical": "testng", "aliases": ["testng"], "category": "测试工具"},
+    {"canonical": "fiddler", "aliases": ["fiddler"], "category": "测试工具"},
+    {"canonical": "charles", "aliases": ["charles"], "category": "测试工具"},
+    {"canonical": "禅道", "aliases": ["禅道"], "category": "测试工具"},
+    {"canonical": "sft", "aliases": ["sft", "监督微调"], "category": "微调"},
+    {"canonical": "lora", "aliases": ["lora"], "category": "微调"},
+    {"canonical": "qwen", "aliases": ["qwen", "通义千问", "通义"], "category": "大模型"},
+    {"canonical": "文心", "aliases": ["文心"], "category": "大模型"},
+    {"canonical": "openai", "aliases": ["openai", "chatgpt", "gpt-4", "gpt4"], "category": "大模型"},
+    {"canonical": "deepseek", "aliases": ["deepseek"], "category": "大模型"},
+    {"canonical": "glm", "aliases": ["chatglm", "glm-4", "智谱"], "category": "大模型"}
+  ]
+}

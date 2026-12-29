@@ -1,0 +1,5 @@
+# 阶段 2 · 数据清洗与岗位分类
+# 沙箱实测：pandas 3.1.0 / openpyxl 3.1.5（Python 3.11.1）
+# 已验证兼容：pandas 2.2.3 同样跑通，统计表逐表一致
+pandas>=2.0
+openpyxl>=3.1

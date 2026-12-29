@@ -1,0 +1,31 @@
+{
+  "corpus": "阶段2 clean_jobs.csv.gz，keep=1 且 is_cs_job=1，并做文本级去重（同文只留 1 条）",
+  "n_docs_raw": 30460,
+  "n_dedup_removed": 5187,
+  "n_docs": 25273,
+  "n_four": 5743,
+  "n_docs_by_family": {
+    "Agent": 1074,
+    "前端": 1144,
+    "后端": 1952,
+    "测试": 1573
+  },
+  "total_tokens": 2322244,
+  "avg_tokens": 91.9,
+  "median_tokens": 65,
+  "vocab_size": 24306,
+  "vocab_min_count": 3,
+  "tech_terms": 225,
+  "stopwords": 954,
+  "tfidf_formula": "TFIDF=(1+ln(tf_class))*(ln((1+N)/(1+df))+1), N=25273 文档",
+  "idf_scope": "文档级 IDF，df 取全库（25273 条）中出现该词的 JD 数",
+  "min_df_for_tfidf": 20,
+  "edu_exp_scope": "四类 7674 条（未做文本去重，与阶段 3 口径一致）",
+  "duty_paragraph_coverage": {
+    "Agent": 871,
+    "前端": 821,
+    "后端": 1512,
+    "测试": 1470
+  },
+  "elapsed_sec": 7.9
+}

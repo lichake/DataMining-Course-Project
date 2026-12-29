@@ -1,0 +1,8 @@
+# 阶段 5 · AI 对比、结果验证与研究结论
+# 沙箱实测：pandas 3.1.0 / numpy 2.3.5 / matplotlib 3.10.9 / openpyxl 3.1.5 / jieba 0.42.1
+# 另测过 pandas 2.2.3，同样跑通
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+openpyxl>=3.1
+jieba>=0.42

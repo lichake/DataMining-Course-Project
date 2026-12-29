@@ -1,0 +1,4 @@
+1）高频技能/技术关键词：Java/Go/Python 至少一门、Spring 生态、数据库设计与 SQL 优化、缓存、消息队列、微服务与分布式、高并发与性能调优、接口设计。
+2）常用工具与中间件：Spring Boot / Spring Cloud、MySQL、Redis、Kafka / RabbitMQ、MyBatis、Docker 与 Kubernetes、Nginx。
+3）学历与经验：本科及以上为主，硕士在基础架构等岗位有一定优势；3—5 年经验需求较多，应届岗更看重基础与实习。
+4）岗位特点：强调系统稳定性、并发与数据一致性，业务与历史系统维护占比高；是软件岗位中需求量最大的方向。

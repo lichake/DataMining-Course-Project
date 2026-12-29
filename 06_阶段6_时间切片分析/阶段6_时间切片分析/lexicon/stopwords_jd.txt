@@ -1,0 +1,92 @@
+# 中文停用词表（通用虚词 + JD 模板词 + 招聘流程词 + 泛化动词）
+# 说明：技术词（含技术词典里的规范名/别名）会在代码里自动剔除，不会被这条表误删。
+# 一行一个词，# 开头为注释。
+
+# ---------- 通用虚词 / 代词 / 连词 ----------
+的 了 和 与 及 或 等 在 是 有 为 对 我 我们 你 您 他 她 它 这 那 其 之 此 该 各 每 某 本
+也 就 都 而 但 并 且 却 又 还 很 更 最 较 太 非常 十分 比较 更为 更加 尤其 特别
+不 没 没有 无 未 非 别 勿 可 可以 可能 能够 能 会 要 应 应当 应该 需要 必须 需 得
+以 于 由 将 把 被 让 使 给 向 从 到 至 按 据 依 靠 通过 经过 根据 基于 按照 针对 围绕
+如果 若 如 若如 因为 所以 因此 因而 从而 于是 则 即 便 即使 虽然 尽管 但 然而 不过 而且 并且 或者 还是 以及 以及 等等
+什么 怎么 如何 为何 哪些 哪个 多少 是否 能否 可否
+一 二 三 四 五 六 七 八 九 十 百 千 万 亿 个 些 种 类 个 位 名 次 项 条 份 年 月 日 天 周 小时
+我们 你们 他们 大家 自己 本人 本公司 我司 贵司
+上 下 前 后 内 外 中 之间 之中 方面 层面 层面 角度
+
+# ---------- JD 模板词 / 结构词 ----------
+岗位 职位 职务 职责 工作职责 岗位职责 任职 任职要求 任职资格 岗位要求 要求 描述 职位描述 说明
+工作内容 主要内容 内容 如下 以下 以上 下述 下列 上述 下列 详见
+招聘 诚聘 招募 应聘 投递 简历 面试 笔试 offer 入职 到岗 转正
+福利 待遇 薪资 薪酬 工资 年薪 月薪 五险一金 双休 补助 补贴 奖金 期权 股票 年假 体检 团建 下午茶 零食 弹性 加班 996
+公司 企业 集团 团队 部门 组织 单位 事业部 中心 总部 分公司 项目 项目组
+发展 成长 晋升 通道 空间 氛围 文化 环境 机会 平台 舞台
+我们 期待 欢迎 诚邀 邀请 加入 携手 共创 一起
+地址 地点 工作地点 办公 交通 班车 食堂 宿舍
+联系 联系方式 邮箱 邮件 电话 微信 扫码 私信 咨询 备注 命名 格式 附件
+注意 提示 注 备注 注明 优先 优先考虑 加分 加分项 者优先 以上 优先录用
+应届 应届生 毕业生 校招 社招 实习 实习生 全职 兼职 正式 试用 试用期
+人员 人才 候选人 同学 小伙伴 伙伴 成员 员工 领导 上级 主管 经理 负责人
+本科 硕士 博士 专科 大专 研究生 学历 学位 专业 毕业 院校 985 211 双一流 统招 全日制
+性别 年龄 户籍 婚否 身体健康 吃苦耐劳 抗压 抗压能力 责任心 敬业 踏实 稳重 诚信
+以上学历 相关专业 优先考虑 相关工作经验 工作经验 工作年限 年限 年以上 年以内 以内 以下
+熟悉 熟练 熟练掌握 掌握 精通 了解 理解 懂得 会用 使用 运用 应用 借助 利用
+具备 具有 拥有 具备良好 拥有良好 有一定 较强 良好 优秀 扎实 丰富 深入 一定
+参与 负责 主导 主持 承担 承接 配合 协助 支持 协同 协作 沟通 沟通能力 协调 协调能力
+推动 推进 落地 统筹 组织 管理 带团队 指导 培养 赋能
+完成 进行 开展 实施 执行 落实 输出 提供 交付 达成 达成目标 跟踪 跟进 闭环 复盘 总结 汇报
+开发 设计 编写 撰写 搭建 构建 建设 实现 编码 重构 维护 保障 确保 保证 提升 提高 改进 改进 优化 解决 处理 分析 研究 探索 尝试 规划 制定 评估 审核 检查 优化
+学习 学习能力 主动 积极 热情 开放 好奇 责任感 使命感 价值观 认同
+工作 任务 需求 事项 事务 事宜 流程 规范 标准 制度 机制 体系 方案 计划 策略 方法 手段 思路 逻辑
+能力 素质 素养 意识 思维 习惯 态度 心态 精神
+经验 背景 经历 积累 沉淀 积累
+团队合作 团队精神 团队协作 跨部门 跨团队 跨职能
+时间 效率 质量 成本 进度 节奏 压力 挑战 问题 难点 痛点 场景 情况 过程 结果 效果 价值 意义 作用 影响
+很 非常 更 最 较 比较 较多 较多 一定 一定
+这个 那个 这些 那些 这里 那里 其中 其他 其它 另外 此外 同时 与此同时 综上 总之 因此
+所有 全部 大量 部分 主要 核心 关键 重要 基础 基本 常规 常见 常用 主流 前沿 领先
+能 能够 能够独立 独立 独立完成 独自
+你 您 您的 你的 我们 我们的
+不限 无要求 不限专业 学历不限 经验不限 专业不限
+若干 多名 数名 名 人 人数
+以上内容 以上要求 以上条件 具体要求 详细要求
+面试 通过 合格 符合 匹配 适合 胜任
+
+# ---------- 英文停用词 ----------
+a an the and or of to in on for with at by from as is are was were be been being am
+will would shall should can could may might must have has had do does did done not no nor
+but if then than that this these those it its it's their our your we you they he she his her them us
+i me my mine ours yours theirs
+also more most other others such very well too only just even still yet
+use used using via per etc eg ie vs
+work working works job role team company ability abilities strong good excellent great
+knowledge understanding familiar familiarity familiarwith preferred plus
+develop developer developers development engineer engineers engineering
+design designed designing build building implement implementation maintain maintenance maintainability
+support supporting ensure ensuring provide providing deliver delivering
+required requirement requirements responsibilities responsibility qualification qualifications
+skill skills candidate candidates experience experiences year years
+new next within across join us you'll we're we've
+responsible related relevant similar following including include includes
+help helping make making take taking get getting keep keeping
+one two three first second third
+able well-known solid proficient proficiency expert expertise mastery
+background familiarity with like such as etc
+服务
+
+# ---------- 泛化名词 / 低信息量词（第一轮取样后补） ----------
+技术 相关 产品 业务 系统 研发 包括 领域 工程师 工程 用户 有限公司 行业 设备 客户 持续
+至少 方向 信息 合作 电子 生产 功能 代码 体验 文档 迭代 高效 快速 复杂 控制 智能
+女士 先生 优先 期待 欢迎
+# 城市名（正文里的地点信息，非技能）
+北京 上海 深圳 杭州 广州 成都 南京 武汉 西安 苏州 长沙 珠海 合肥 天津 重庆 青岛 厦门 郑州
+济南 无锡 宁波 佛山 东莞 常州 南昌 福州 大连 沈阳 哈尔滨 长春 昆明 贵阳 兰州 南宁 海口 太原
+石家庄 温州 金华 嘉兴 绍兴 台州 泉州 惠州 中山 江门 肇庆 香港 新加坡 海外
+面向 一种 限于 实际 目标 驱动 介绍 融资 上市 科技 原理 创新 知识 模块 生成 风险 资源
+销售 运营 定位 通信 视觉 汽车 机械 集成电路 半导体 硬件 仿真 电商 驾驶 稳定性 视频 深度
+编程语言 软件工程 解决方案 领域 方向
+材料 制造 全球 工艺 建立 结合 分项 运行 论文 供应商 理论 实践 决策 感知 自动
+# 第二轮取样后补（英文碎片与固定搭配）
+语言 难关 攻克 市面 志愿
+boot ate tool tools calling function functions
+# 第三轮：公司 JD 模板残留
+字节 跳动 在读 课题 未公开 打造 热爱 关注 高质量 真实 现场 日常 战略 经营 活动 举报 高级 资深

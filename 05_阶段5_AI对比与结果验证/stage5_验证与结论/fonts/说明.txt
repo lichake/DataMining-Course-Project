@@ -1,0 +1,6 @@
+把任一中文字体（.ttf / .otf）放到本目录即可。
+脚本优先加载本目录字体；否则自动探测系统字体：
+  Windows: C:/Windows/Fonts/msyh.ttc（微软雅黑）
+  macOS:   /System/Library/Fonts/PingFang.ttc
+  Linux:   Noto Sans CJK / 文泉驿
+本目录默认留空（避免包体变大）。

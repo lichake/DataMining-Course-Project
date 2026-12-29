@@ -1,0 +1,46 @@
+﻿# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.official_venv/
+.pytest_cache/
+.pytest_tmp*/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Browser/runtime state
+.playwright-browsers/
+playwright-report/
+test-results/
+storage_state*.json
+cookies*.json
+.browseract-data/
+
+# uv cache
+.uv-cache/
+
+# Node dependencies
+node_modules/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+analysis/.work/
+artifacts/
+output/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+1）高频技能/技术关键词：大模型应用开发、Prompt 工程、RAG 检索增强、Agent 工作流与工具调用、Function Calling、Memory/规划、模型微调（SFT/LoRA）、效果评测与迭代。
+2）常用工具与框架：LangChain / LlamaIndex、向量数据库（Milvus、Faiss 等）、OpenAI 及国产大模型 API、Dify、vLLM、HuggingFace Transformers、Docker。
+3）学历与经验：本科及以上，计算机、人工智能相关专业，硕士优先；1—3 年经验或应届均可，多数要求有 LLM 项目落地经验。
+4）岗位特点：相比传统后端，更看重对模型能力边界的判断与效果评测，工程实现与算法调优并重；技术迭代快，需要持续跟进新框架、新模型。

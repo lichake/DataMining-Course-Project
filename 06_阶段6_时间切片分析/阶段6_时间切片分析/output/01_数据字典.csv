@@ -1,0 +1,11 @@
+﻿字段,含义,覆盖率/取值,本阶段用途
+record_id,岗位记录唯一 id,—,主键 / 回连
+full_jd,JD 全文（清洗后）,100%,词命中匹配对象
+job_family4,四类重点岗位标签（Agent/前端/后端/测试）,100%,族分层因子
+pub_date,发布日期（published_at）,100.0%,主时间索引
+quarter,发布季度（2025Q1–2026Q3，2026Q3 仅 8 月）,100%,主展示轴 / 趋势检验 x
+ym,发布年月（YYYY-MM）,100%,月度细序列
+source_platform,来源平台（official=官网 / nowcoder=牛客）,100%,来源分层稳健性
+date_valid,发布日期是否有效（阶段3口径）,100%（筛选后）,入组条件 date_valid=1
+date_source,发布日期来源（原始字段/标题解析等）,—,追溯用
+text_dedup,是否在阶段4文本去重集合内（record_id∈jd_tokens）,—,主口径=是；未去重作对照

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-08-18",
+  "main_dataset": {
+    "companies": 2333,
+    "input_records": 76061,
+    "jobs_after_exact_deduplication": 74745,
+    "published_jobs_after_data_quality_correction": 74655,
+    "exact_duplicates_merged": 16381,
+    "misattributed_duplicates_removed": 90,
+    "all_jobs_had_full_jd": true
+  },
+  "input_records_by_source": {
+    "nowcoder": 19852,
+    "boss": 4486,
+    "official": 33140,
+    "liepin": 17177
+  },
+  "competition_analysis": {
+    "companies": 476,
+    "jobs": 3865,
+    "recommendation_jobs_after_template_deduplication": 3370,
+    "named_competition_jobs": 1795,
+    "domain_identified_jobs": 1368,
+    "generic_competition_jobs": 702
+  },
+  "education_analysis": {
+    "jobs_explicitly_mentioning_985": 322,
+    "jobs_explicitly_mentioning_211": 298,
+    "jobs_explicitly_mentioning_double_first_class": 79,
+    "masters_or_above_required": 4875,
+    "bachelors_or_above_required": 25517
+  },
+  "notes": [
+    "The normalized full-JD corpus is distributed in data/main; redundant raw responses and per-source mirrors are not.",
+    "Counts reflect a time-bounded research snapshot and may not match current openings.",
+    "The original source manifest split BOSS into base and incremental batches; they are combined here."
+  ]
+}

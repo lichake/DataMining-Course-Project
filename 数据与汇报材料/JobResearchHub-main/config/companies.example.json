@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "output_dir": "output/official",
+  "defaults": {
+    "browser": "fallback",
+    "delay_seconds": 1.0,
+    "respect_robots_txt": true,
+    "retries": 2,
+    "timeout_seconds": 25
+  },
+  "companies": [
+    {
+      "id": "example",
+      "name": "Example Company",
+      "homepage": "https://example.com/",
+      "career_urls": ["https://example.com/careers"],
+      "adapter": "auto",
+      "browser": "never",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# 阶段 3 · 岗位数量与时间趋势分析
+# 沙箱实测：pandas 3.1.0 / numpy 2.3.5 / matplotlib 3.10.9 / scipy 1.17.1
+# 已验证兼容：pandas 2.2.3 / numpy 1.26.4 / matplotlib 3.8.4 / scipy 1.13.1
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+# scipy 只用于学历、经验结构的卡方检验；缺失时脚本不会报错，只把 p 值留空
+scipy>=1.10
